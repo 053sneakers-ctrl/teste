@@ -1,0 +1,6 @@
+{
+  "name": "Teia & Linho — Moda Sustentável",
+  "description": "Loja de roupas sustentáveis com rastreabilidade de fibras orgânicas, carrinho de compras e painel completo de administração.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

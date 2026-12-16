@@ -1,11 +1,29 @@
-<div align="center">
+# Teia & Linho — Moda Sustentável
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Loja de vestuário sustentável com vitrine editorial, rastreabilidade de fibras, sacola de compras, acompanhamento de pedidos e painel de administração.
 
-  <h1>Built with AI Studio</h2>
+## Desenvolvimento Local
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Build de Produção
 
-</div>
+```bash
+npm run build
+npm run preview
+```
+
+## Deploy na Vercel
+
+O projeto já inclui `vercel.json` configurado para Vite (`dist/` como diretório de saída, rewrites de SPA e cache de ativos).
+
+1. **Via GitHub (recomendado):** envie o repositório para o GitHub, acesse a Vercel, clique em **Add New Project**, importe o repositório e clique em **Deploy** (nenhuma variável de ambiente obrigatória é necessária para o funcionamento da loja e do painel admin).
+2. **Via Vercel CLI:**
+
+```bash
+npm i -g vercel
+vercel --prod
+```
